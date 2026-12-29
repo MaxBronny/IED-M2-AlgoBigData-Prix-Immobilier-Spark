@@ -37,7 +37,7 @@ Le modèle retenu est le GBT réglé. Il est enregistré dans `models/gbt_prix_i
 ## Organisation
 
 ```
-BRONNY_Maxime_ProjetBigData/
+IED-M2-AlgoBigData-Prix-Immobilier-Spark/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
@@ -54,7 +54,7 @@ BRONNY_Maxime_ProjetBigData/
 
 ## Données à télécharger
 
-Les données ne sont ni dans l'archive ni dans le dépôt git (voir `.gitignore`) : les dossiers `data/raw` et `data/processed` sont vides au départ. Les fichiers se téléchargent sur data.gouv.fr (Demandes de valeurs foncières géolocalisées, Etalab, Licence Ouverte 2.0) :
+Les données ne sont pas dans le dépôt git (voir `.gitignore`) : les dossiers `data/raw` et `data/processed` sont vides au départ. Les fichiers se téléchargent sur data.gouv.fr (Demandes de valeurs foncières géolocalisées, Etalab, Licence Ouverte 2.0) :
 https://files.data.gouv.fr/geo-dvf/latest/csv/
 
 Pour chacune des années 2022, 2023 et 2024, télécharger le fichier `full.csv.gz` du dossier de l'année et le placer dans `data/raw` sous le nom suivant, sans le décompresser :
@@ -69,7 +69,7 @@ Pour chacune des années 2022, 2023 et 2024, télécharger le fichier `full.csv.
 
 Prérequis : Python 3.11 ou plus (exigé par PySpark 4.3.0) et Java 17 ou 21. Le notebook réserve 8 Go de mémoire à Spark.
 
-Après avoir cloné le dépôt ou décompressé l'archive, se placer dans le dossier `BRONNY_Maxime_ProjetBigData` :
+Après avoir cloné le dépôt, se placer à sa racine :
 
 ```bash
 python -m venv venv
