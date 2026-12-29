@@ -32,6 +32,8 @@ Résultats sur le jeu de test (471 843 logements), avec PySpark 4.3.0 en mode lo
 
 Le modèle retenu est le GBT réglé. Il est enregistré dans `models/gbt_prix_immobilier`.
 
+Le détail est dans le [rapport](reports/BRONNY_Maxime_Rapport.pdf) et dans le [diaporama de présentation](reports/BRONNY_Maxime_Presentation.pdf).
+
 ![MAE de chaque méthode sur le jeu de test](reports/figures/comparaison_mae.png)
 
 ## Organisation
@@ -48,6 +50,8 @@ IED-M2-AlgoBigData-Prix-Immobilier-Spark/
 │   └── prix_immobilier.ipynb   tout le projet, de la lecture à l'évaluation
 ├── models/             meilleur modèle enregistré
 └── reports/
+    ├── BRONNY_Maxime_Rapport.pdf        rapport du projet (20 pages)
+    ├── BRONNY_Maxime_Presentation.pdf   diaporama de présentation (13 diapositives)
     ├── Page_de_presentation_rapport.png
     └── figures/        graphiques produits par le notebook
 ```
