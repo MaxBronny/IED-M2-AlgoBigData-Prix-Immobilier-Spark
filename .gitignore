@@ -1,0 +1,11 @@
+# Données : à télécharger (voir le README) ou recréées par le notebook
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Environnement Python et fichiers temporaires
+venv/
+.venv/
+.ipynb_checkpoints/
+__pycache__/

@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.SQLTransformer","timestamp":1797534091872,"sparkVersion":"4.3.0","uid":"SQLTransformer_3d32360a0202","paramMap":{"statement":"SELECT *, EXP(prediction) AS prix_predit FROM __THIS__"},"defaultParamMap":{}}
