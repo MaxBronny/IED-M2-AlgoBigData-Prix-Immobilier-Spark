@@ -1,5 +1,9 @@
 # Estimer le prix de vente d'un logement en France
 
+<p align="center">
+  <img src="reports/Page_de_presentation_rapport.png" alt="Page de présentation du rapport" width="450">
+</p>
+
 Projet final du cours « Algorithmes distribués pour le Big Data » (Master 2 Big Data, Université Paris 8).
 Maxime BRONNY, n° 19009314.
 
@@ -44,6 +48,7 @@ BRONNY_Maxime_ProjetBigData/
 │   └── prix_immobilier.ipynb   tout le projet, de la lecture à l'évaluation
 ├── models/             meilleur modèle enregistré
 └── reports/
+    ├── Page_de_presentation_rapport.png
     └── figures/        graphiques produits par le notebook
 ```
 
