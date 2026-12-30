@@ -16,7 +16,7 @@ Peut-on estimer le prix de vente d'une maison ou d'un appartement à partir de s
 - Indicateur principal : MAE en euros, complétée par la RMSE et le R².
 - Méthodes : deux baselines (prix médian, prix moyen), régression linéaire, forêt aléatoire et GBT. Les trois méthodes sont réglées avec `TrainValidationSplit`.
 
-Tout le projet est dans le notebook [notebooks/prix_immobilier.ipynb](notebooks/prix_immobilier.ipynb), enregistré avec ses sorties : il se lit directement sur GitHub, sans rien installer.
+Tout le projet est dans le notebook [notebooks/IED-M2-AlgoBigData-Notebook-Maxime BRONNY-19009314.ipynb](notebooks/IED-M2-AlgoBigData-Notebook-Maxime%20BRONNY-19009314.ipynb), enregistré avec ses sorties : il se lit directement sur GitHub, sans rien installer.
 
 ## Résultats
 
@@ -47,7 +47,8 @@ IED-M2-AlgoBigData-Prix-Immobilier-Spark/
 │   ├── raw/            fichiers DVF à télécharger (csv.gz)
 │   └── processed/      logements nettoyés, au format Parquet
 ├── notebooks/
-│   └── prix_immobilier.ipynb   tout le projet, de la lecture à l'évaluation
+│   └── IED-M2-AlgoBigData-Notebook-Maxime BRONNY-19009314.ipynb
+│                       tout le projet, de la lecture à l'évaluation
 ├── models/             meilleur modèle enregistré
 └── reports/
     ├── BRONNY_Maxime_Rapport.pdf        rapport du projet (20 pages)
@@ -80,7 +81,7 @@ python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 
-jupyter notebook notebooks/prix_immobilier.ipynb
+jupyter notebook "notebooks/IED-M2-AlgoBigData-Notebook-Maxime BRONNY-19009314.ipynb"
 ```
 
 Dans Jupyter, lancer toutes les cellules dans l'ordre. Le notebook écrit le Parquet dans `data/processed`, les figures dans `reports/figures` et le modèle dans `models`. L'exécution complète prend environ 8 minutes 30 sur un ordinateur portable à 16 cœurs.
